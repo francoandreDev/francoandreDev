@@ -1,8 +1,10 @@
-<h1 align="center">Hi, I'm Franco Calmette 👋</h1>
+<p align="right"><b>Español</b> · <a href="README.en.md">English</a></p>
+
+<h1 align="center">Hola, soy Franco Calmette 👋</h1>
 
 <p align="center">
-  <b>Full-stack developer · Angular · .NET · TypeScript</b><br>
-  Lima, Peru 🇵🇪 · Open to on-site, hybrid and remote roles
+  <b>Desarrollador full-stack · Angular · .NET · TypeScript</b><br>
+  Lima, Perú 🇵🇪 · Disponible para trabajo presencial, híbrido o remoto
 </p>
 
 <p align="center">
@@ -12,53 +14,53 @@
 
 ---
 
-## 🧑‍💻 About me
+## 🧑‍💻 Sobre mí
 
-I build and run production software end to end: architecture, backend, frontend, deployment and the observability to know when something breaks. I care about measurable results, documented decisions and tests that prevent regressions.
+Construyo y opero software en producción de punta a punta: arquitectura, backend, frontend, despliegue y la observabilidad para saber cuándo algo falla. Me importan los resultados medibles, las decisiones documentadas y las pruebas que evitan regresiones.
 
-- 🏫 **Sole developer** of a school intranet in production (~240 students, 22 teachers, ~160 families).
-- ⛏️ Full-stack developer on a team building an **ERP for mining operations**.
-- 🖥️ Systems assistant: technical support and infrastructure, including a server migration to **Azure**.
-- 📚 Currently studying distributed systems, reliability and system design ([knowledge](https://github.com/francoandreDev/knowledge)).
+- 🏫 **Único desarrollador** de una intranet escolar en producción (~240 estudiantes, 22 profesores, ~160 familias).
+- ⛏️ Desarrollador full-stack en el equipo de un **ERP para operaciones mineras**.
+- 🖥️ Asistente de sistemas: soporte técnico e infraestructura, incluida una migración de servidor a **Azure**.
+- 📚 Estudio sistemas distribuidos, confiabilidad y diseño de sistemas ([knowledge](https://github.com/francoandreDev/knowledge)).
 
-## 💼 Experience
+## 💼 Experiencia
 
-### Systems Assistant · Armattura S.A.C. — *Nov 2025 – present*
+### Asistente de Sistemas · Armattura S.A.C. — *nov. 2025 – actualidad*
 
-**School intranet** (Angular, .NET 10, EF Core, Azure SQL, SignalR, PWA, Capacitor)
-- Biometric attendance: **20,000+ records** since April, only 0.5 % entered manually.
-- Family emails: **15,500+ sent** (98 % delivered), bounce detection, blocklist and zero exact duplicates enforced by a unique index.
-- In-house observability: errors grouped by cause, end-to-end correlation, median server latency ≈ **155 ms**.
-- Offline writes with a local queue (WAL) in the browser; k6 load-test generator built into the app.
-- Diagnosed a 5-month-old concurrency bug (shared `DbContext` inside `Task.WhenAll`), traced it to the commit and fixed it with a regression test.
-- Handover-ready: **148 invariants, 12 ADRs, 27 fitness functions, 3,896 backend tests**.
-- Architecture and decisions are my own; implementation is AI-assisted under explicit process and verification rules.
+**Intranet escolar** (Angular, .NET 10, EF Core, Azure SQL, SignalR, PWA, Capacitor)
+- Asistencia biométrica: **más de 20.000 registros** desde abril; solo el 0,5 % cargado a mano.
+- Correos a familias: **más de 15.500 enviados** (98 % entregados), detección de rebotes, lista negra y cero duplicados exactos gracias a un índice único.
+- Observabilidad propia: errores agrupados por causa, correlación de punta a punta y latencia mediana de servidor ≈ **155 ms**.
+- Escritura offline con cola local (WAL) en el navegador y generador de pruebas de carga k6 integrado.
+- Diagnostiqué un bug de concurrencia de cinco meses (`DbContext` compartido en un `Task.WhenAll`), lo rastreé hasta el commit y lo corregí con una prueba de regresión.
+- Lista para traspaso: **148 invariantes, 12 ADRs, 27 fitness functions y 3.896 tests de backend**.
+- Arquitectura y decisiones propias; implementación asistida por IA con reglas de proceso y verificación.
 
-**Mining ERP** (Angular, .NET, SQL Server, Python)
-- Standardized screens: responsive tables, dynamic filters, PDF reports and watermarked Excel exports (380+ frontend commits).
-- Performance: server-side pagination, Web Workers, lazy loading, Service Worker asset caching.
-- Android app with Capacitor; role- and user-level permissions with expiration.
-- Vehicle/carrier lookup service in **FastAPI + Playwright**: 12 sources, rate limiting, circuit breaker, retries with backoff, containerized.
+**ERP minero** (Angular, .NET, SQL Server, Python)
+- Pantallas estandarizadas: tablas responsive, filtros dinámicos, reportes PDF y exportaciones a Excel con marca de agua (más de 380 commits en el frontend).
+- Rendimiento: paginación en servidor, Web Workers, carga diferida y caché de assets con Service Worker.
+- App Android con Capacitor; permisos por rol y por usuario con expiración.
+- Servicio de consulta vehicular y de transportistas con **FastAPI + Playwright**: 12 fuentes, límite de frecuencia, circuit breaker, reintentos con backoff y despliegue en contenedor.
 
-**Infrastructure & support**
-- Migrated a physical server to a **Windows Server VM on Azure**: migration scripts, backups, disk separation (SMB share, SQL Server, app data) and **WireGuard** access with no exposed ports.
+**Infraestructura y soporte**
+- Migración de un servidor físico a una **VM con Windows Server en Azure**: scripts de migración, copias de seguridad, separación por discos (carpeta SMB, SQL Server y datos de aplicaciones) y acceso por **WireGuard** sin exponer puertos.
 
-### Web Developer · Agencia Online Consigue Ventas — *Feb 2025 – Jun 2025*
-- WordPress, Elementor and WooCommerce sites in a remote Scrum team.
+### Desarrollador web · Agencia Online Consigue Ventas — *feb. 2025 – jun. 2025*
+- Sitios con WordPress, Elementor y WooCommerce en un equipo remoto con Scrum.
 
-## 🚀 Public projects
+## 🚀 Proyectos públicos
 
-| Project | Stack | What it is |
+| Proyecto | Stack | Qué es |
 | --- | --- | --- |
-| [monitoreo](https://github.com/francoandreDev/monitoreo) | TypeScript · Bun | Prototype exception-capture library for client, server and native apps. |
-| [Reservas-Cine](https://github.com/francoandreDev/Reservas-Cine) | Angular · Spring Boot · PostgreSQL | Booking system with separated frontend, backend and database. |
-| [repo-tickets](https://github.com/francoandreDev/repo-tickets) | Angular · Spring Boot | Ticketing app: versioned API, Kanban, users, roles, charts, soft/hard delete. |
-| [knowledge](https://github.com/francoandreDev/knowledge) | MDX | Self-study reference: web, systems, git and teamwork, communication. |
-| [small-challenges-qwik](https://github.com/francoandreDev/small-challenges-qwik) | Qwik · TypeScript | Small UI challenges — [live demo](https://small-challenges-qwik.vercel.app). |
+| [monitoreo](https://github.com/francoandreDev/monitoreo) | TypeScript · Bun | Prototipo de librería de captura de excepciones para apps cliente, servidor y nativas. |
+| [Reservas-Cine](https://github.com/francoandreDev/Reservas-Cine) | Angular · Spring Boot · PostgreSQL | Sistema de reservas con frontend, backend y base de datos separados. |
+| [repo-tickets](https://github.com/francoandreDev/repo-tickets) | Angular · Spring Boot | Gestión de tickets: API versionada, Kanban, usuarios, roles, gráficos y borrado lógico/físico. |
+| [knowledge](https://github.com/francoandreDev/knowledge) | MDX | Referencia de autoestudio: web, sistemas, git y trabajo en equipo, comunicación. |
+| [small-challenges-qwik](https://github.com/francoandreDev/small-challenges-qwik) | Qwik · TypeScript | Pequeños retos de UI — [demo](https://small-challenges-qwik.vercel.app). |
 
-## 🧰 Tech stack
+## 🧰 Stack
 
-**Daily**
+**Uso diario**
 
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -70,7 +72,7 @@ I build and run production software end to end: architecture, backend, frontend,
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white)
 
-**Also used in projects**
+**También en proyectos**
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
@@ -84,7 +86,7 @@ I build and run production software end to end: architecture, backend, frontend,
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 
-**Tooling & ops**
+**Herramientas y operaciones**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -92,9 +94,9 @@ I build and run production software end to end: architecture, backend, frontend,
 ![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-## 🎓 Education & certifications
+## 🎓 Formación y certificaciones
 
 - **Universidad Privada del Norte**
 - **Cisco CCNA** — Introduction to Networks · Switching, Routing and Wireless Essentials (2025)
 - **EF SET English** — B2 Upper Intermediate (2024)
-- **Academlo** — Full-Stack Web Development & Computer Science; Data Structures and Algorithms; Back-End Node; Back-End Django; React (2022)
+- **Academlo** — Desarrollo Web Full-Stack y Ciencias de la Computación; Estructuras de Datos y Algoritmos; Back-End Node; Back-End Django; React (2022)
