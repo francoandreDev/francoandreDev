@@ -48,15 +48,16 @@ I build and run production software end to end: architecture, backend, frontend,
 ### Web Developer · Agencia Online Consigue Ventas — *Feb 2025 – Jun 2025*
 - WordPress, Elementor and WooCommerce sites in a remote Scrum team.
 
-## 🚀 Public projects
+## 🚀 Featured projects
 
 | Project | Stack | What it is |
 | --- | --- | --- |
-| [monitoreo](https://github.com/francoandreDev/monitoreo) | TypeScript · Bun | Prototype exception-capture library for client, server and native apps. |
-| [Reservas-Cine](https://github.com/francoandreDev/Reservas-Cine) | Angular · Spring Boot · PostgreSQL | Booking system with separated frontend, backend and database. |
-| [repo-tickets](https://github.com/francoandreDev/repo-tickets) | Angular · Spring Boot | Ticketing app: versioned API, Kanban, users, roles, charts, soft/hard delete. |
-| [knowledge](https://github.com/francoandreDev/knowledge) | MDX | Self-study reference: web, systems, git and teamwork, communication. |
-| [small-challenges-qwik](https://github.com/francoandreDev/small-challenges-qwik) | Qwik · TypeScript | Small UI challenges — [live demo](https://small-challenges-qwik.vercel.app). |
+| **[Treevassion](https://treevassion.netlify.app/)** | Angular 21 · Three.js · Rust/WASM | 3D voxel browser game: procedural terrain with biomes and caves, combat and crafting. Offline-first PWA with SSR; terrain generation runs in Rust compiled to WASM. Private repo. |
+| **[mi cerebro](https://mibro.netlify.app/)** · [repo](https://github.com/francoandreDev/mi-cerebro) | Angular 21 · Capacitor · Tauri | Local-first second brain: notes, tasks, goals, calendar, reminders, books and music. Data lives in a folder the user owns, no cloud. Web, Android, iOS and desktop. |
+| **[systems-mastery](https://kledge.netlify.app/)** · [repo](https://github.com/francoandreDev/knowledge) | Astro · MDX | Self-study platform: 18 worlds and 246 units with exercises and live demos, from the web to distributed systems and technical leadership. |
+| **[Escribir](https://remote-wrr.netlify.app/)** | JavaScript · GitHub API | VS Code–style notes editor that stores each note as Markdown in a GitHub repo and syncs with commit, pull and push. Private repo. |
+
+**Other projects:** [monitoreo](https://github.com/francoandreDev/monitoreo) (exception-capture library, TypeScript/Bun) · [Reservas-Cine](https://github.com/francoandreDev/Reservas-Cine) and [repo-tickets](https://github.com/francoandreDev/repo-tickets) (Angular + Spring Boot) · [tienda-virtual](https://github.com/francoandreDev/tienda-virtual) (e-commerce with Angular SSR and Spring Boot)
 
 ## 🧰 Tech stack
 
@@ -74,6 +75,11 @@ I build and run production software end to end: architecture, backend, frontend,
 
 **Also used in projects**
 
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
