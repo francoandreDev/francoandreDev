@@ -3,7 +3,7 @@
 <h1 align="center">Hi, I'm Franco Calmette 👋</h1>
 
 <p align="center">
-  <b>Full-stack developer · Angular · .NET · TypeScript</b><br>
+  <b>Full-stack web developer · Angular · .NET · TypeScript</b><br>
   Lima, Peru 🇵🇪 · Open to on-site, hybrid and remote roles
 </p>
 
