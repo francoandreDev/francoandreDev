@@ -33,7 +33,7 @@ Construyo y opero software en producción de punta a punta: arquitectura, backen
 - Correos a familias: **más de 15.500 enviados** (98 % entregados), detección de rebotes, lista negra y cero duplicados exactos gracias a un índice único.
 - Observabilidad propia: errores agrupados por causa, correlación de punta a punta y latencia mediana de servidor ≈ **155 ms**.
 - Escritura offline con cola local (WAL) en el navegador y generador de pruebas de carga k6 integrado.
-- Diagnostiqué un bug de concurrencia de cinco meses (`DbContext` compartido en un `Task.WhenAll`), lo rastreé hasta el commit y lo corregí con una prueba de regresión.
+- En mis validaciones en producción apareció un bug de concurrencia de cinco meses (`DbContext` compartido en un `Task.WhenAll`); lo investigué y corregí con asistencia de IA, evaluando alternativas, con prueba de regresión.
 - Lista para traspaso: **148 invariantes, 12 ADRs, 27 fitness functions y 3.896 tests de backend**.
 - Arquitectura y decisiones propias; implementación asistida por IA con reglas de proceso y verificación.
 

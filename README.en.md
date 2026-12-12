@@ -33,7 +33,7 @@ I build and run production software end to end: architecture, backend, frontend,
 - Family emails: **15,500+ sent** (98 % delivered), bounce detection, blocklist and zero exact duplicates enforced by a unique index.
 - In-house observability: errors grouped by cause, end-to-end correlation, median server latency ≈ **155 ms**.
 - Offline writes with a local queue (WAL) in the browser; k6 load-test generator built into the app.
-- Diagnosed a 5-month-old concurrency bug (shared `DbContext` inside `Task.WhenAll`), traced it to the commit and fixed it with a regression test.
+- My production checks surfaced a 5-month-old concurrency bug (shared `DbContext` inside `Task.WhenAll`); I investigated and fixed it with AI assistance, weighing alternatives, with a regression test.
 - Handover-ready: **148 invariants, 12 ADRs, 27 fitness functions, 3,896 backend tests**.
 - Architecture and decisions are my own; implementation is AI-assisted under explicit process and verification rules.
 
