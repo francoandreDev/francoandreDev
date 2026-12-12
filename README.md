@@ -54,11 +54,11 @@ Construyo y opero software en producción de punta a punta: arquitectura, backen
 | Proyecto | Stack | Qué es |
 | --- | --- | --- |
 | **[Treevassion](https://treevassion.netlify.app/)** | Angular 21 · Three.js · Rust/WASM | Juego de navegador 3D de vóxeles: terreno procedural con biomas y cuevas, combate y crafting. PWA offline-first con SSR; la generación de terreno corre en Rust compilado a WASM. Repo privado. |
-| **[mi cerebro](https://mibro.netlify.app/)** · [repo](https://github.com/francoandreDev/mi-cerebro) | Angular 21 · Capacitor · Tauri | Segundo cerebro local: notas, tareas, objetivos, calendario, recordatorios, libros y música. Los datos viven en una carpeta del usuario, sin nube. Web, Android, iOS y escritorio. |
+| **[mi cerebro](https://mibro.netlify.app/)** · [repo](https://github.com/francoandreDev/mi-cerebro) | Angular 21 · Capacitor · Tauri | Segundo cerebro local: notas, tareas, objetivos, calendario, recordatorios, libros y música. Los datos viven en una carpeta del usuario, sin nube obligatoria: la sincronización con GitHub es opcional. Web, Android, iOS y escritorio. |
 | **[systems-mastery](https://kledge.netlify.app/)** · [repo](https://github.com/francoandreDev/knowledge) | Astro · MDX | Plataforma de autoestudio: 18 mundos y 246 unidades con ejercicios y demos en vivo, de la web a sistemas distribuidos y liderazgo técnico. |
 | **[Escribir](https://remote-wrr.netlify.app/)** | JavaScript · GitHub API | Editor de notas tipo VS Code que guarda cada nota como Markdown en un repo de GitHub y sincroniza con commit, pull y push. Repo privado. |
 
-**Otros proyectos:** [monitoreo](https://github.com/francoandreDev/monitoreo) (librería de captura de excepciones, TypeScript/Bun) · [Reservas-Cine](https://github.com/francoandreDev/Reservas-Cine) y [repo-tickets](https://github.com/francoandreDev/repo-tickets) (Angular + Spring Boot) · [tienda-virtual](https://github.com/francoandreDev/tienda-virtual) (e-commerce con Angular SSR y Spring Boot)
+**Otros proyectos:** [monitoreo](https://github.com/francoandreDev/monitoreo) (librería de captura de excepciones, TypeScript/Bun) · [Reservas-Cine](https://github.com/francoandreDev/Reservas-Cine) y [repo-tickets](https://github.com/francoandreDev/repo-tickets) (Angular + Spring Boot)
 
 ## 🧰 Stack
 

@@ -54,11 +54,11 @@ I build and run production software end to end: architecture, backend, frontend,
 | Project | Stack | What it is |
 | --- | --- | --- |
 | **[Treevassion](https://treevassion.netlify.app/)** | Angular 21 · Three.js · Rust/WASM | 3D voxel browser game: procedural terrain with biomes and caves, combat and crafting. Offline-first PWA with SSR; terrain generation runs in Rust compiled to WASM. Private repo. |
-| **[mi cerebro](https://mibro.netlify.app/)** · [repo](https://github.com/francoandreDev/mi-cerebro) | Angular 21 · Capacitor · Tauri | Local-first second brain: notes, tasks, goals, calendar, reminders, books and music. Data lives in a folder the user owns, no cloud. Web, Android, iOS and desktop. |
+| **[mi cerebro](https://mibro.netlify.app/)** · [repo](https://github.com/francoandreDev/mi-cerebro) | Angular 21 · Capacitor · Tauri | Local-first second brain: notes, tasks, goals, calendar, reminders, books and music. Data lives in a folder the user owns, no cloud required: GitHub sync is optional. Web, Android, iOS and desktop. |
 | **[systems-mastery](https://kledge.netlify.app/)** · [repo](https://github.com/francoandreDev/knowledge) | Astro · MDX | Self-study platform: 18 worlds and 246 units with exercises and live demos, from the web to distributed systems and technical leadership. |
 | **[Escribir](https://remote-wrr.netlify.app/)** | JavaScript · GitHub API | VS Code–style notes editor that stores each note as Markdown in a GitHub repo and syncs with commit, pull and push. Private repo. |
 
-**Other projects:** [monitoreo](https://github.com/francoandreDev/monitoreo) (exception-capture library, TypeScript/Bun) · [Reservas-Cine](https://github.com/francoandreDev/Reservas-Cine) and [repo-tickets](https://github.com/francoandreDev/repo-tickets) (Angular + Spring Boot) · [tienda-virtual](https://github.com/francoandreDev/tienda-virtual) (e-commerce with Angular SSR and Spring Boot)
+**Other projects:** [monitoreo](https://github.com/francoandreDev/monitoreo) (exception-capture library, TypeScript/Bun) · [Reservas-Cine](https://github.com/francoandreDev/Reservas-Cine) and [repo-tickets](https://github.com/francoandreDev/repo-tickets) (Angular + Spring Boot)
 
 ## 🧰 Tech stack
 
